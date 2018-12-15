@@ -2,5 +2,5 @@ Welcome to the num wiki!
 
 # Big picture
 
-# Database
+# Databases
 1. [Module database](./Module-database)
